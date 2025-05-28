@@ -61,7 +61,7 @@ const NavBarComponent = () => {
 						textDecoration: "none",
 					}}
 				>
-					Sai Veerabhadra Medavarapu
+					Hithesh M
 				</Typography>
 
 				{/* Desktop Navigation Links */}

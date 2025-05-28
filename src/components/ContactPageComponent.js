@@ -75,7 +75,7 @@ const ContactPageComponent = () => {
 						<Typography
 							variant="h6"
 							component="a"
-							href="https://www.linkedin.com/in/sai-veerabhadra-medavarapu-05466a341/"
+							href="https://www.linkedin.com/in/hithesh-v-05466a341/"
 							target="_blank"
 							rel="noopener noreferrer"
 							sx={{
@@ -85,7 +85,7 @@ const ContactPageComponent = () => {
 								"&:hover": { textDecoration: "underline" },
 							}}
 						>
-							www.linkedin.com/in/hiteshmedavarapu
+							https://www.linkedin.com/in/hithesh-v-05466a341/
 						</Typography>
 					</Box>
 				</Grid>

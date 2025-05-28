@@ -13,7 +13,7 @@ const LandingPageComponent = () => {
 	const theme = useTheme();
 	const isSmallScreen = useMediaQuery(theme.breakpoints.down("sm"));
 
-	const firstName = "Sai Veerabhadra H";
+	const firstName = "Veerabhadra Hithesh";
 	const lastName = "Medavarapu";
 
 	const handleDownload = () => {

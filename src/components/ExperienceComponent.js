@@ -28,6 +28,7 @@ const experienceData = [
 		company: "Denken Solutions",
 		duration: "Jan 2024 - Present",
 		achievements: [
+			"Successfully launched a cross-platform mobile application and a web-site for AMC Ladder (a Medical exam preparation platform) within 3 months, achieving a 30% increase in user engagement and a 25% reduction in bounce rate.",
 			"Developed frontend components using React and React Native.",
 			"Designed layouts and prototypes in Figma and Canva. Implemented server-side logic in Node.js and Express, tested APIs with Postman.",
 			"Managed code with GitHub and deployed to AWS. Designed NoSQL databases using MongoDB and Firebase.",
