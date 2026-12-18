@@ -1,5 +1,3 @@
-import React from "react";
-import { Box, Typography, Card, CardContent } from "@mui/material";
 
 const experienceData = [
 	{
@@ -40,65 +38,13 @@ const experienceData = [
 	},
 ];
 
-const ExperienceComponent = () => {
-	return (
-		<Box
-			sx={{
-				backgroundColor: "#212A31",
-				p: { xs: 1, sm: 4 },
-				color: "#fff",
-				minHeight: "100vh",
-				position: "relative",
-			}}
-		>
-			<Typography
-				variant="h4"
-				align="center"
-				sx={{
-					margin: "20px 0px",
-					"&::after": {
-						content: '""',
-						display: "block",
-						width: "60px",
-						height: "3px",
-						backgroundColor: "#D3D9D4",
-						margin: "8px auto 0",
-					},
-				}}
-			>
-				Professional Experience
-			</Typography>
-
-			<Box sx={{ position: "relative", width: "100%" }}>
-				{/* Continuous vertical line */}
-				<Box
-					sx={{
-						position: "absolute",
-						left: { xs: "5%", sm: "10%" },
-						top: 0,
-						bottom: 0,
-						width: "2px",
-						backgroundColor: "#aaa",
-						zIndex: 1,
-					}}
-				/>
-
-				{experienceData.map((item) => (
-					<Card key={item.company} sx={{ ml: "12%", width: "84%", mb: 3, bgcolor: "#124E66", color: "white", textAlign: "left" }}>
-						<CardContent>
-							<Typography variant="h5">{item.role} · {item.company}</Typography>
-							<Typography sx={{ color: "#D3D9D4" }}>{item.duration}</Typography>
-							<Box component="ul" sx={{ pl: 2.5, mb: 0 }}>
-								{item.achievements.map((text) => (
-									<Typography component="li" key={text} sx={{ mt: 1 }}>{text}</Typography>
-								))}
-							</Box>
-						</CardContent>
-					</Card>
-				))}
-			</Box>
-		</Box>
-	);
-};
-
-export default ExperienceComponent;
+export default function Experience() {
+  return <section id="experience"><div className="wrap">
+    <h2><small>01 /</small> Experience</h2>
+    {experienceData.map(({company,role,duration,achievements},index)=>
+      <details key={company} open={index===0}>
+        <summary><h3>{company}</h3><div>{role}<p>{duration}</p></div></summary>
+        <ul>{achievements.map(line=><li key={line}>{line}</li>)}</ul>
+      </details>)}
+  </div></section>;
+}

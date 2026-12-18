@@ -1,38 +1,102 @@
-.App {
-  text-align: center;
+.site{
+  --paper:#f8f7f2;--ink:#191915;--muted:#565750;--line:#d9d9cf;--accent:#ff5327;
+  background:var(--paper);color:var(--ink);font:500 16px/1.6 "Manrope Variable",sans-serif;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.dark{--paper:#161715;--ink:#faf9f3;--muted:#bebfb8;--line:#393b36;--accent:#ff7249}
+::selection{background:#ffaf91;color:black}
+.wrap{width:88%;max-width:1280px;margin:auto}
+a,button,summary{color:inherit;text-decoration:none;cursor:pointer}
+button{font:inherit;background:none;padding:0}
+a,button{transition:background .2s,color .2s,border-color .2s}
+a:hover,summary:hover h3{color:var(--accent)}
+svg{width:18px;height:18px;stroke-width:1.8}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar,nav,.pill,.circle,.actions,.location,.links,.links a,.role,footer a{display:flex;align-items:center}
+.bar{height:78px;gap:16px}
+.brand{font-size:30px;font-weight:850;letter-spacing:-.09em;margin-right:auto}
+.brand span,h1 span,h2 span,small{color:var(--accent)}
+nav{gap:clamp(20px,3vw,55px);margin-right:26px;font-size:14px;font-weight:650}
+.circle,.pill{border-radius:99px;justify-content:center;border:1px solid var(--line)}
+.circle{width:42px;height:42px}
+.menu{display:none}
+.pill{padding:15px 25px;gap:18px;background:var(--ink);color:var(--paper);font-weight:700;font-size:15px;border-color:var(--ink)}
+.small{padding:9px 19px;font-size:14px;gap:12px}
+.outline{background:transparent;color:var(--ink);border-color:var(--line)}
+.circle:hover,.pill:hover{background:var(--accent);border-color:var(--accent);color:#111}
+.hero{display:grid;grid-template-columns:56% 44%;align-items:center;padding:clamp(58px,6vw,100px) 0}
+.intro{position:relative;z-index:1;pointer-events:none}
+.intro>*{pointer-events:auto;width:fit-content}
+.mono,small{font:400 13px "IBM Plex Mono",monospace;letter-spacing:.09em;text-transform:uppercase}
+.role{gap:13px}
+.role i{background:var(--accent);width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 5px #ff53271a;margin-left:5px}
+h1{font-size:min(7.9vw,115px);font-weight:800;letter-spacing:-.082em;line-height:.99;margin:28px 0 26px -.055em}
+p,li,.location{color:var(--muted)}
+.intro p{font-size:clamp(17px,1.4vw,21px);max-width:min(95%,510px);letter-spacing:-.015em}
+strong{color:var(--ink);font-weight:800}
+.actions{margin:32px 0 22px;gap:14px}
+.location{gap:7px;font-size:14px}
+.art{position:relative;overflow:hidden;aspect-ratio:1}
+canvas{display:block;width:100%;background:var(--paper);color:var(--ink)}
+.art button{position:absolute;right:0;bottom:0;width:34px;height:34px}
+.art svg{width:14px}
+section{border-top:1px solid var(--line);padding:70px 0 88px}
+h2{font-size:clamp(40px,4.4vw,68px);letter-spacing:-.065em;line-height:1.1;margin-bottom:45px;display:flex;gap:22px;align-items:center}
+small{font-size:16px;font-weight:bold}
+h3{font-size:21px;letter-spacing:-.04em;line-height:1.3}
+details{border-top:1px solid var(--line)}
+summary{display:grid;grid-template-columns:35% 1fr auto;align-items:center;padding:26px 0;font-size:18px;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary h3{font-size:clamp(24px,2.5vw,40px)}
+summary p{font-size:14px;font-weight:500;margin-top:3px}
+summary:after{content:'+';font-size:26px;font-weight:400}
+details[open] summary:after{content:'−';color:var(--accent)}
+ul{margin:0 5% 34px 35%;padding-left:18px}
+li{margin-bottom:10px;padding-left:4px}
+li::marker{color:var(--accent)}
+article,.grid{display:grid;grid-template-columns:1fr 1fr;column-gap:7%;row-gap:30px}
+#projects article,footer{background:#20211e;color:#faf9f3;padding:5%}
+#projects article{border-radius:24px}
+#projects h3{font-size:clamp(32px,3.4vw,54px);line-height:1.1;letter-spacing:-.06em}
+#projects p{color:#d2d3ca}
+#projects .mono,.metrics b{color:#ff815b}
+#projects .mono,article p{margin-bottom:18px}
+.metrics,.tags{display:flex;gap:20px;font-size:14px}
+.metrics b{display:block;font-size:36px;letter-spacing:-.05em}
+.tags{flex-wrap:wrap;gap:7px;margin-top:26px}
+.tags span{padding:4px 12px;border-radius:20px;border:1px solid #595b51;font-size:13px}
+.grid>div{border-top:1px solid var(--line);padding-top:24px}
+.grid p,#about p{margin-top:10px}
+#about article>p{margin-top:0;font-size:20px}
+footer{padding:70px 0}
+footer h2{display:block;font-size:min(10vw,145px);margin-bottom:22px}
+footer a{gap:6px;width:fit-content;font-size:clamp(16px,3vw,38px)}
+.links{margin-top:50px;gap:24px;border-top:1px solid #484942;padding-top:28px;flex-wrap:wrap}
+.links a{font-size:15px}
+.links .circle{margin-left:auto}
+@media(max-width:850px){
+  .bar{height:68px;gap:10px}
+  .menu{display:flex}
+  nav{display:none;position:absolute;top:100%;left:0;width:100%;padding:24px;background:var(--paper);border-bottom:1px solid var(--line)}
+  nav.open{display:flex;flex-direction:column}
+  .actions .pill{padding:13px 16px;gap:8px;font-size:14px}
+  article,.grid{grid-template-columns:1fr}
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+@media(max-width:700px){
+  .hero{grid-template-columns:100%;padding:48px 0 32px}
+  h1{font-size:14vw;margin:22px 0}
+  .intro p{max-width:100%}
+  .actions{margin:24px 0 16px;gap:9px}
+  .art{width:min(96%,390px);margin:20px auto 0}
+  section{padding:44px 0}
+  h2{gap:14px;margin-bottom:28px}
+  summary{grid-template-columns:1fr auto;gap:8px;font-size:16px}
+  summary div{grid-row:2;grid-column:1/-1}
+  ul{margin-left:0;margin-right:0}
+  #projects article{padding:26px 20px}
+  .links{gap:14px}
+  .links a:first-child{width:100%}
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@media(max-width:390px){
+  .actions .pill{font-size:13px;padding:12px 10px}
+  .small{padding:9px 13px}
 }

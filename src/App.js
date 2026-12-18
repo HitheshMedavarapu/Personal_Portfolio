@@ -1,36 +1,33 @@
+import { useState } from "react";
+import { MotionConfig } from "motion/react";
+import "@fontsource-variable/manrope";
+import "@fontsource/ibm-plex-mono/400.css";
 import "./App.css";
-import AboutMeComponent from "./components/AboutmeComponent";
-import ProjectsComponent from "./components/ProjectsComponent";
-import ExperienceComponent from "./components/ExperienceComponent";
-import SkillsComponent from "./components/SkillsComponent";
-import ContactPageComponent from "./components/ContactPageComponent";
-import LandingPageComponent from "./components/LandingPageComponent";
-import NavBarComponent from "./components/NavBarComponent";
+import About from "./components/AboutmeComponent";
+import Projects from "./components/ProjectsComponent";
+import Experience from "./components/ExperienceComponent";
+import Skills from "./components/SkillsComponent";
+import Contact from "./components/ContactPageComponent";
+import Landing from "./components/LandingPageComponent";
+import Nav from "./components/NavBarComponent";
 
-function App() {
-  return (
-    <div className="App">
-      <NavBarComponent />
-      <div id="landing">
-        <LandingPageComponent />
-      </div>
-      <div id="about">
-        <AboutMeComponent />
-      </div>
-      <div id="experience">
-        <ExperienceComponent />
-      </div>
-      <div id="skills">
-        <SkillsComponent />
-      </div>
-      <div id="projects">
-        <ProjectsComponent />
-      </div>
-      <div id="contact">
-        <ContactPageComponent />
-      </div>
+export default function App() {
+  const [dark,setDark] = useState(()=>localStorage.getItem("theme")==="dark");
+  function toggle(){
+    localStorage.setItem("theme",dark?"light":"dark");
+    setDark(!dark);
+  }
+  return <MotionConfig reducedMotion="user">
+    <div className={dark ? "site dark" : "site"} id="top">
+      <Nav dark={dark} toggle={toggle}/>
+      <main>
+        <Landing dark={dark}/>
+        <Experience/>
+        <Projects/>
+        <Skills/>
+        <About/>
+      </main>
+      <Contact/>
     </div>
-  );
+  </MotionConfig>;
 }
-
-export default App;
