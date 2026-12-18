@@ -1,6 +1,6 @@
 import "./App.css";
 import AboutMeComponent from "./components/AboutmeComponent";
-import CertificationsComponent from "./components/CertificationsComponent";
+import ProjectsComponent from "./components/ProjectsComponent";
 import ExperienceComponent from "./components/ExperienceComponent";
 import SkillsComponent from "./components/SkillsComponent";
 import ContactPageComponent from "./components/ContactPageComponent";
@@ -23,8 +23,8 @@ function App() {
       <div id="skills">
         <SkillsComponent />
       </div>
-      <div id="certifications">
-        <CertificationsComponent />
+      <div id="projects">
+        <ProjectsComponent />
       </div>
       <div id="contact">
         <ContactPageComponent />

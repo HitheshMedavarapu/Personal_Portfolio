@@ -1,0 +1,10 @@
+{
+  "Programming Languages": "Python, Golang, JavaScript (ES6+), TypeScript, SQL, Bash, PowerShell.",
+  "Backend Development & API Integration": "FastAPI, Pydantic, AsyncIO, Boto3, REST APIs, Microservices Architecture, Distributed Systems, Event-Driven Architecture, Asynchronous Processing, Batch Processing.",
+  "Frontend Development": "React.js, JavaScript, TypeScript, Reusable UI Components, Interactive Dashboards, REST API Integration.",
+  "Databases & Caching": "Amazon DynamoDB, Amazon ElastiCache, Data Modeling, Indexing, Query Optimization.",
+  "AWS Cloud Services": "Lambda, ECS Fargate, S3, Athena, SQS, SNS, EventBridge, API Gateway, IAM, CloudWatch.",
+  "AI & Cybersecurity": "AI-Powered Chatbots, AI-Assisted Workflow Automation, Automated Ticket Responses, Intelligent Incident Recovery, Endpoint Security, Endpoint Detection and Response (EDR), Security Enforcement, Device Access Management, Automated Remediation, Security Automation.",
+  "DevOps & Infrastructure Automation": "Docker, Git, GitHub Actions, CI/CD Pipelines, AWS CDK, Infrastructure as Code (IaC), Automated Deployments.",
+  "Testing & Software Engineering": "Pytest, Unit Testing, Integration Testing, API Testing, Production Troubleshooting, Code Reviews, Agile/Scrum, Software Development Life Cycle (SDLC)."
+}

@@ -3,13 +3,20 @@ import { Grid, Box, Typography, Card, CardContent } from "@mui/material";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGraduationCap } from "@fortawesome/free-solid-svg-icons";
 
-// Example data for "About Me" and "Education"
+
 const educationDetails = [
 	{
 		institution: "SUNY New Paltz",
 		degree: "Master of Science in Computer and Information Sciences",
-		location: "New Paltz, NY.",
+		location: "New Paltz, NY",
 		date: "May 2024",
+		icon: faGraduationCap,
+	},
+	{
+		institution: "KL University",
+		degree: "Bachelor of Technology in Computer Science & Engineering",
+		location: "India",
+		date: "May 2022",
 		icon: faGraduationCap,
 	},
 ];
@@ -41,13 +48,13 @@ const AboutMeComponent = () => {
 						About Me
 					</Typography>
 					<Typography variant="body1" paragraph sx={{ fontSize: "18px" }}>
-						I am a creative and driven software engineer dedicated to building digital solutions that transform everyday challenges into intuitive experiences. I bring clarity and innovation to every project.
+						I’m a software engineer based in California with four years of experience building applications and distributed services for cybersecurity, banking and insurance.
 					</Typography>
 					<Typography variant="body1" paragraph sx={{ fontSize: "18px" }}>
-						My focus is on developing applications that are not only visually appealing but also highly functional. I value clean, efficient code and scalable design in all my work.
+						At Amazon, I build services that protect enterprise devices. I use Python, Go and AWS to reconcile security records, automate remediation and help support teams recover from failed tasks.
 					</Typography>
 					<Typography variant="body1" paragraph sx={{ fontSize: "18px" }}>
-						I believe in continuous learning and collaboration, striving to grow professionally while delivering meaningful impact. I am committed to advancing technology with purpose and precision.
+						At Popular Bank and Accenture, I built FastAPI services and React interfaces for customers making payments, managing policies and filing claims.
 					</Typography>
 				</Grid>
 

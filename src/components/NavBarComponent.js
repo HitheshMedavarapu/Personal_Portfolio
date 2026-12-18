@@ -31,7 +31,7 @@ const NavBarComponent = () => {
 		"About",
 		"Experience",
 		"Skills",
-		"Certifications",
+		"Projects",
 		"Contact",
 	];
 

@@ -13,13 +13,13 @@ const LandingPageComponent = () => {
 	const theme = useTheme();
 	const isSmallScreen = useMediaQuery(theme.breakpoints.down("sm"));
 
-	const firstName = "Veerabhadra Hithesh";
+	const firstName = "Hithesh";
 	const lastName = "Medavarapu";
 
 	const handleDownload = () => {
 		const link = document.createElement("a");
 		link.href = resume;
-		link.download = "Resume.pdf";
+		link.download = "Hithesh-Medavarapu-Resume.pdf";
 		link.click();
 	};
 
@@ -149,7 +149,7 @@ const LandingPageComponent = () => {
 					marginBottom: 4,
 				}}
 			>
-				Code. Create. Innovate.
+				Software Engineer
 			</Typography>
 
 			<Box

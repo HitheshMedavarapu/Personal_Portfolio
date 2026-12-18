@@ -3,40 +3,41 @@ import { Box, Typography, Card, CardContent } from "@mui/material";
 
 const experienceData = [
 	{
-		role: "Software Developer Intern",
-		company: "Sanridge Pvt Ltd",
-		duration: "Jan 2020 - May 2022",
+		role: "Software Development Engineer I",
+		company: "Amazon",
+		duration: "Jul 2025 – Present · San Luis Obispo, CA",
 		achievements: [
-			"Designed and developed the cab booking feature for the “Excelli Super App” using Figma for UI/UX, collaborated with stakeholders to translate user needs into front-end solutions with HTML/CSS and JavaScript, and ensured code quality through reviews and documentation management."
-		]
-	},
-	{
-		role: "Graduate Assistant",
-		company: "SUNY New Paltz",
-		duration: "May 2023 - Dec 2023",
-		achievements: [
-			"Developed and deployed a full-stack AI-powered grading website using modern frameworks (React.js, Angular, FastAPI) and AWS, reducing grading time by 80% and improving student satisfaction by 50%, while also managing project communications, tracking key metrics with Tableau/Power BI, and ensuring clear documentation."
+			"Integrated internal services with endpoint detection and response platforms to automate security enforcement and remediation using Python, Go, Bash and PowerShell.",
+			"Built a daily reconciliation pipeline that matches asset returns with security records and resolves stale tasks. SQS, SNS and EventBridge handle batches and retries.",
+			"Developed a reusable S3 reader that processes large files in chunks with Python, Boto3 and Lambda, reducing memory use and timeouts.",
+			"Redesigned DynamoDB schemas and REST APIs to work within the 400 KB item limit and add devices without restarting active security tasks.",
+			"Automated ticket responses with an AI chatbot and used AI to retry queued messages after API throttling failures.",
+			"Standardized infrastructure deployments with AWS CDK and TypeScript.",
 		],
 	},
 	{
-		type: "heading",
-		title: "My Experiences"
+		role: "Software Engineer",
+		company: "Popular Bank",
+		duration: "Jul 2024 – Jun 2025 · New York, NY",
+		achievements: [
+			"Built FastAPI endpoints for onboarding, accounts, payments, authentication and transaction history, plus reusable React and TypeScript components across seven banking workflows.",
+			"Supported over 100,000 banking transactions per month with asynchronous payment processing and status updates using Lambda, SQS and DynamoDB.",
+			"Optimized SQL queries and DynamoDB indexes and secured document and API access with S3, API Gateway and IAM.",
+			"Automated deployments and testing with AWS CDK, Docker, GitHub Actions and Pytest, and monitored production in CloudWatch.",
+		],
 	},
 	{
-		type: "experience",
-		role: "Software Engineer - Web and Mobile Platforms",
-		company: "Denken Solutions",
-		duration: "Jan 2024 - Present",
+		role: "Software Engineer",
+		company: "Accenture",
+		duration: "Jan 2021 – Jul 2022 · India",
 		achievements: [
-			"Successfully launched a cross-platform mobile application and a web-site for AMC Ladder (a Medical exam preparation platform) within 3 months, achieving a 30% increase in user engagement and a 25% reduction in bounce rate.",
-			"Developed frontend components using React and React Native.",
-			"Designed layouts and prototypes in Figma and Canva. Implemented server-side logic in Node.js and Express, tested APIs with Postman.",
-			"Managed code with GitHub and deployed to AWS. Designed NoSQL databases using MongoDB and Firebase.",
-			"Utilized Android Studio, Expo, Xcode for mobile app development. Integrated content management system (CMS) tools for efficient workflows.",
-			"Designed and implemented RESTful APIs that handle over 1,000 requests per second with 99.9% uptime. Collaborated with cross-functional teams to deliver new features using Agile methodologies, completing sprints with 95% success rate.",
-			"Optimized database queries resulting in 60% reduction in response time for critical business operations. Implemented automated testing frameworks that increase code coverage to 90% and reduced bug incidents by 35%."
-		]
-	}
+			"Built Python services for enrollment, premiums and coverage checks. FastAPI and Pydantic APIs validated eligibility and requests for over 15,000 claims each month.",
+			"Created reusable React and TypeScript components for reviewing policies, submitting claims and tracking their status.",
+			"Cut query execution time by 20% by optimizing SQL joins, subqueries and data access.",
+			"Reduced synchronous processing time by 25% by moving claims validation and policy updates to background tasks with Lambda, SQS and AsyncIO.",
+			"Automated builds, tests and deployments with Docker, Jenkins and Pytest.",
+		],
+	},
 ];
 
 const ExperienceComponent = () => {
@@ -65,7 +66,7 @@ const ExperienceComponent = () => {
 					},
 				}}
 			>
-				My Internships
+				Professional Experience
 			</Typography>
 
 			<Box sx={{ position: "relative", width: "100%" }}>
@@ -82,95 +83,19 @@ const ExperienceComponent = () => {
 					}}
 				/>
 
-				{experienceData.map((item, index) => {
-					if (item.type === "heading") {
-						// Render a section heading
-						return (
-							<Box
-								key={index}
-								sx={{
-									textAlign: "center",
-									margin: "40px 0",
-									position: "relative",
-									zIndex: 2,
-								}}
-							>
-								<Typography
-									variant="h4"
-									align="center"
-									sx={{
-										margin: "20px 0px",
-										"&::after": {
-											content: '""',
-											display: "block",
-											width: "60px",
-											height: "3px",
-											backgroundColor: "#D3D9D4",
-											margin: "8px auto 0",
-										},
-									}}
-								>
-									{item.title}
-								</Typography>
+				{experienceData.map((item) => (
+					<Card key={item.company} sx={{ ml: "12%", width: "84%", mb: 3, bgcolor: "#124E66", color: "white", textAlign: "left" }}>
+						<CardContent>
+							<Typography variant="h5">{item.role} · {item.company}</Typography>
+							<Typography sx={{ color: "#D3D9D4" }}>{item.duration}</Typography>
+							<Box component="ul" sx={{ pl: 2.5, mb: 0 }}>
+								{item.achievements.map((text) => (
+									<Typography component="li" key={text} sx={{ mt: 1 }}>{text}</Typography>
+								))}
 							</Box>
-						);
-					} else {
-						// Render an experience card with its dot
-						return (
-							<Box
-								key={index}
-								sx={{
-									display: "flex",
-									justifyContent: "flex-start",
-									alignItems: "center",
-									marginBottom: 4,
-									position: "relative",
-									zIndex: 2,
-								}}
-							>
-								{/* Dot on the vertical line */}
-								<Box
-									sx={{
-										position: "absolute",
-										left: { xs: "5%", sm: "10%" },
-										transform: "translate(-50%, -50%)",
-										width: 16,
-										height: 16,
-										borderRadius: "50%",
-										backgroundColor: "#333",
-										border: "2px solid #aaa",
-									}}
-								/>
-
-								{/* Experience Card */}
-								<Card
-									sx={{
-										width: "80%",
-										backgroundColor: "#124E66",
-										color: "#fff",
-										borderRadius: 2,
-										boxShadow: "0 4px 10px rgba(0, 0, 0, 0.3)",
-										marginLeft: { xs: "12%", sm: "12%" },
-									}}
-								>
-									<CardContent>
-										<Typography variant="h4" gutterBottom>
-											{item.role} - {item.company}
-										</Typography>
-										<Typography variant="body2" gutterBottom>
-											{item.duration}
-										</Typography>
-										<Typography variant="body1">
-											{item.achievements.map((ach, idx) => (
-												<Box key={idx}>- {ach}</Box>
-											))}
-										</Typography>
-									</CardContent>
-								</Card>
-							</Box>
-						);
-					}
-				})}
+						</CardContent>
+					</Card>
+				))}
 			</Box>
 		</Box>
 	);
