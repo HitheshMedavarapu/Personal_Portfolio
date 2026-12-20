@@ -1,5 +1,4 @@
-
-const experienceData = [
+export const experienceData = [
 	{
 		role: "Software Development Engineer I",
 		company: "Amazon",

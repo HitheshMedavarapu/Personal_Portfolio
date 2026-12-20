@@ -1,10 +1,9 @@
 import { motion } from "motion/react";
-import { useState } from "react";
 
 const views = ["Classic", "Netflix", "Amazon", "YouTube", "Reddit", "Instagram"];
 
-export default function ViewSwitcher({ onCycle }) {
-  const [index, setIndex] = useState(0);
+export default function ViewSwitcher({ mode, onCycle }) {
+  const index = views.indexOf(mode);
   const next = (index + 1) % views.length;
 
   return (
@@ -12,11 +11,8 @@ export default function ViewSwitcher({ onCycle }) {
       type="button"
       className="view-switch"
       aria-label={`Portfolio mode: ${views[index]}. Next: ${views[next]}`}
-      title={`Next: ${views[next]} · App layouts coming soon`}
-      onClick={() => {
-        setIndex(next);
-        onCycle();
-      }}
+      title={`Next: ${views[next]}`}
+      onClick={() => onCycle(views[next])}
     >
       {views.map((name, position) => (
         <span key={name} className={index === position ? "active-mode" : ""}>
