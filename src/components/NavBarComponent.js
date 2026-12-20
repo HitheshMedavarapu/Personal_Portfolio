@@ -19,6 +19,6 @@ export default function Nav({dark,toggle,mode,setMode}) {
       <button className="menu circle" aria-expanded={open} aria-label="Menu" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button>
     </div>
   </header>
-  <ViewSwitcher mode={mode} onCycle={next => {setOpen(false); setMode(next);}}/>
+  <ViewSwitcher mode={mode} onSelect={next => {setOpen(false); setMode(next);}}/>
   </>;
 }

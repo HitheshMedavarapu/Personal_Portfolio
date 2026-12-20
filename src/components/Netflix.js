@@ -1,43 +1,12 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, ChevronLeft, ChevronRight, Download, Info, Play, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Download, Info, Play, X } from "lucide-react";
 import "@fontsource/bebas-neue/latin-400.css";
 import resume from "../assets/resume.pdf";
 import { Intro } from "./LandingPageComponent";
-import { experienceData } from "./ExperienceComponent";
-import { AssistantDetails, sideProjects } from "./ProjectsComponent";
 import { Biography } from "./AboutmeComponent";
 import Publications from "./PublicationsComponent";
-import skills from "./skills.json";
 
-const still = name => process.env.PUBLIC_URL + "/stills/" + name + ".jpg";
-const jobs = experienceData.map(({company, role, duration, achievements}, i) => ({
-  title: company,
-  caption: role,
-  image: ["city", "towers", "studio"][i],
-  details: <>
-    <p>{duration}</p>
-    <ul>{achievements.map(line => <li key={line}>{line}</li>)}</ul>
-  </>
-}));
-
-const projects = [
-  {title: "IT Incident Management Assistant", caption: "Applied AI", image: "servers", details: <AssistantDetails/>},
-  ...sideProjects.map(({title, description, repo}, i) => ({
-    title, caption: "Side project", image: i === 0 ? "road" : "soccer",
-    details: <>
-      <p>{description}</p>
-      <a href={`https://github.com/HitheshMedavarapu/${repo}`} target="_blank" rel="noopener noreferrer">
-        View on GitHub <ArrowUpRight/>
-      </a>
-    </>
-  }))
-];
-
-const skillImages = ["laptop", "chip", "office", "servers", "stars", "city", "sunrise", "team"];
-const topics = Object.entries(skills).map(([title, list], i) => ({
-  title, image: skillImages[i], caption: "Skills",
-  details: <div className="tags">{list.replace(/\.$/, "").split(", ").map(item => <span key={item}>{item}</span>)}</div>
-}));
+import { still, jobs, projects, topics } from "./portfolioCatalog";
 
 function Shelf({id, title, items, select}) {
   const rail = useRef(null);
