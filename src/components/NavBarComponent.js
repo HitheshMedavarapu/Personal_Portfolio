@@ -7,7 +7,7 @@ export default function Nav({dark,toggle}) {
     <div className="wrap bar">
       <a className="brand" href="#top" onClick={()=>setOpen(false)}>HM<span>.</span></a>
       <nav className={open?"open":""}>
-        {["Experience","Projects","Skills","About"].map(name=>
+        {["Experience","Projects","Publications","Skills","About"].map(name=>
           <a key={name} href={"#"+name.toLowerCase()} onClick={()=>setOpen(false)}>{name}</a>)}
       </nav>
       <button className="circle" onClick={toggle} aria-label="Dark mode" aria-pressed={dark}>{dark?<Sun/>:<Moon/>}</button>

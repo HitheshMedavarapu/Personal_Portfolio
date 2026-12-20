@@ -5,6 +5,7 @@ import "@fontsource/ibm-plex-mono/400.css";
 import "./App.css";
 import About from "./components/AboutmeComponent";
 import Projects from "./components/ProjectsComponent";
+import Publications from "./components/PublicationsComponent";
 import Experience from "./components/ExperienceComponent";
 import Skills from "./components/SkillsComponent";
 import Contact from "./components/ContactPageComponent";
@@ -24,6 +25,7 @@ export default function App() {
         <Landing dark={dark}/>
         <Experience/>
         <Projects/>
+        <Publications/>
         <Skills/>
         <About/>
       </main>

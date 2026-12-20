@@ -100,3 +100,5 @@ footer a{gap:6px;width:fit-content;font-size:clamp(16px,3vw,38px)}
   .actions .pill{font-size:13px;padding:12px 10px}
   .small{padding:9px 13px}
 }
+#publications p{margin:12px 0 0}
+#publications .pill{width:fit-content;margin-top:24px}

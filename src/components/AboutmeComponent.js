@@ -1,6 +1,6 @@
 export default function About(){
   return <section id="about"><div className="wrap">
-    <h2><small>04 /</small> About me</h2>
+    <h2><small>05 /</small> About me</h2>
     <article>
       <p>I’m a California-based software engineer with four years of experience across cybersecurity, banking and insurance. My work spans the services that process payments and claims, the interfaces customers use to track them, and the tools that help teams recover when systems fail.</p>
       <div>
