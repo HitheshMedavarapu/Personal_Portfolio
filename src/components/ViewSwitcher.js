@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 
-const views = ["Classic", "Netflix", "Amazon", "YouTube", "Reddit", "Instagram"];
+export const views = ["Classic", "Netflix", "Amazon", "YouTube", "Reddit", "Instagram"];
 
 export default function ViewSwitcher({ mode, onSelect }) {
   return (

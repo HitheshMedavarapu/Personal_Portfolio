@@ -3,6 +3,8 @@ import { MotionConfig } from "motion/react";
 import "@fontsource-variable/manrope";
 import "@fontsource/ibm-plex-mono/400.css";
 import "./App.css";
+import { views } from "./components/ViewSwitcher";
+import Reddit from "./components/Reddit";
 import YouTube from "./components/YouTube";
 import Amazon from "./components/Amazon";
 import Netflix from "./components/Netflix";
@@ -18,7 +20,24 @@ import Nav from "./components/NavBarComponent";
 
 export default function App() {
   const [dark,setDark] = useState(()=>localStorage.getItem("theme")==="dark");
-  const [mode, setMode] = useState("Classic");
+  const [mode, updateMode] = useState(() => {
+    const requested = new URLSearchParams(window.location.search).get("mode");
+    return views.find(view => view.toLowerCase() === requested?.toLowerCase()) || "Classic";
+  });
+
+  function setMode(next) {
+    if (next === mode) return;
+    const url = new URL(window.location.href);
+    if (next === "Classic") url.searchParams.delete("mode");
+    else url.searchParams.set("mode", next.toLowerCase());
+    url.hash = "";
+    window.history.replaceState(window.history.state, "", url);
+    updateMode(next);
+  }
+
+  if (mode === "Reddit") return <MotionConfig reducedMotion="user">
+    <Reddit setMode={setMode}/>
+  </MotionConfig>;
   if (mode === "YouTube") return <MotionConfig reducedMotion="user">
     <YouTube setMode={setMode}/>
   </MotionConfig>;
