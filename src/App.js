@@ -4,6 +4,7 @@ import "@fontsource-variable/manrope";
 import "@fontsource/ibm-plex-mono/400.css";
 import "./App.css";
 import { views } from "./components/ViewSwitcher";
+import Instagram from "./components/Instagram";
 import Reddit from "./components/Reddit";
 import YouTube from "./components/YouTube";
 import Amazon from "./components/Amazon";
@@ -35,6 +36,9 @@ export default function App() {
     updateMode(next);
   }
 
+  if (mode === "Instagram") return <MotionConfig reducedMotion="user">
+    <Instagram setMode={setMode}/>
+  </MotionConfig>;
   if (mode === "Reddit") return <MotionConfig reducedMotion="user">
     <Reddit setMode={setMode}/>
   </MotionConfig>;

@@ -1,0 +1,96 @@
+.site.ig{--paper:white;--ink:#111;--muted:#666;--line:#dedede;--story:linear-gradient(35deg,#ffd153 8%,#ff542f 31%,#ee087e 56%,#7039d9 88%);font:14px/1.45 Arial,sans-serif}
+.ig button{border:none}
+.ig header,.ig header label,.ig-word,.ig-name,.ig-name a,.ig-counts,.ig-highlights,.ig-tabs,.ig-tabs button,.ig-author,.ig-actions{display:flex;align-items:center}
+.ig header{height:64px;padding:0 max(3%,(100% - 1000px)/2);gap:20px}
+.ig header svg,.ig-actions svg{width:24px;height:24px}
+.ig-word{font:700 29px "Snell Roundhand","Brush Script MT",cursive;letter-spacing:-1px;gap:8px}
+.ig-word svg{stroke:#d62976}
+.ig header label{margin:auto;gap:10px;background:#f3f3f3;border-radius:12px;width: min(40%,350px);padding:8px 14px;color:#777;min-width:0}
+.ig header label svg{width:18px}
+.ig header label:focus-within{outline:2px solid #8e40ad}
+.ig input{flex:1;min-width:0;border:0;outline:0;background:none;font-size:15px}
+.ig-mini{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;color:white;background:var(--story);font:bold 12px Arial}
+.site.ig[data-mode] .view-switch{margin:10px auto;background:#fafafa;border:1px solid var(--line);font:650 14px "Manrope Variable",sans-serif}
+.ig main{width:min(94%,960px);margin:36px auto 64px;min-height:70vh}
+.ig-profile{display:grid;grid-template-columns:32% 1fr;align-items:center;gap:16px 0}
+.ig-ring{display:block;padding:3px;background:var(--story);border-radius:50%}
+.ig-ring>*{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid white}
+.ig-avatar{width:168px;height:168px;padding:4px;grid-row:span 3;justify-self:center}
+.ig-avatar span{display:grid;place-items:center;font:800 58px "Manrope Variable",sans-serif;letter-spacing:-.08em;color:white;background-size:cover;background-position:center;border-width:5px}
+.ig-name{gap:10px}
+.ig h1{font:600 22px Arial;letter-spacing:-.035em;margin:0 10px 0 0}
+.ig-name a{padding:8px 18px;border-radius:9px;background:#efefef;font-weight:600;gap:6px}
+.ig-name a:first-of-type{background:#4059da;color:white}
+.ig-counts{gap:32px;font-size:16px}
+.ig-bio a{display:inline-flex;align-items:center;gap:6px;color:#00376b;font-weight:bold;margin-top:4px}
+.ig-highlights{gap:clamp(16px,4vw,56px);padding:30px 4%;overflow-x:auto;scrollbar-width:none}
+.ig-highlights button{font-size:13px;font-weight:bold;min-width:82px}
+.ig-highlights .ig-ring{width:80px;height:80px;margin:0 auto 8px}
+.ig-ring img{display:block}
+.ig-tabs{border-top:1px solid var(--line);justify-content:center;gap:54px}
+.ig .ig-tabs button{border-top:2px solid transparent;padding:16px 6px;color:#666;gap:7px;font-weight:600}
+.ig .ig-tabs button[aria-pressed=true]{border-color:black;color:black}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.ig-grid button{position:relative;isolation:isolate;aspect-ratio:1;overflow:hidden;background:#252339;text-align:left;color:white}
+.ig-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.ig-grid span{display:flex;flex-direction:column;justify-content:end;position:absolute;inset:0;padding:7%;background:linear-gradient(transparent 24%,#09081bd9);font:800 clamp(16px,2.1vw,28px)/1.08 "Manrope Variable",sans-serif;letter-spacing:-.04em}
+.ig-grid small{color:white;font-size:11px;margin-bottom:8px}
+.ig-grid button:hover img{filter:brightness(.74)}
+.ig-grid button:focus-visible{outline-offset:-4px}
+.ig-empty{text-align:center;padding:60px 0}
+.ig footer{background:#fafafa;color:#111;padding:36px 5%}
+.ig footer h2{font-size:32px}
+.ig footer>a,.ig footer .wrap>a{font-size:clamp(15px,5vw,20px);overflow-wrap:anywhere;max-width:100%}
+.ig footer .links{border-color:var(--line)}
+.ig-view{width:min(1060px,94vw);max-height:90dvh;border:0;border-radius:12px;padding:0}
+.ig-view::backdrop{background:#000b}
+body:has(.ig-view[open]){overflow:hidden}
+.ig-frame{display:grid;grid-template-columns:55% 45%;height:min(660px,86dvh)}
+.ig-photo{position:relative;background:#111}
+.ig-photo img{position:absolute;width:100%;height:100%;object-fit:cover}
+.ig-photo button,.ig-photo span{position:absolute;top:50%;transform:translateY(-50%);display:grid;place-items:center;border-radius:24px;background:#fffe;width:34px;height:34px}
+.ig-photo button:first-of-type{left:12px}
+.ig-photo button:last-of-type{right:12px}
+.ig-photo span{top:28px;right:14px;background:#111b;color:white;width:56px;height:26px}
+.ig-caption{display:flex;flex-direction:column;min-height:0}
+.ig-author,.ig-actions{padding:14px 20px;gap:12px;font-weight:bold}
+.ig-author button,.ig-actions button:last-child{margin-left:auto}
+.ig-actions button:first-child[aria-pressed=true]{color:#ee1641}
+.ig-copy{overflow:auto;flex:1;border-block:1px solid var(--line);padding:22px;font-size:15px}
+.ig-copy h2{font-size:24px;margin:0 0 8px;letter-spacing:-.035em}
+.ig-copy p,.ig-copy li{margin:14px 0;color:#333}
+.ig-copy ul{margin:0}
+.ig-copy a{color:#00376b}
+.ig-copy .metrics b{color:#a91865;font-size:28px}
+.ig-copy #publications{padding:16px 0;border:0}
+.ig-copy #publications h2{display:none}
+.ig-copy #publications article{display:block}
+.ig-copy .wrap{width:100%}
+@media(max-width:760px){
+  .ig main{margin-top:24px}
+  .ig header{gap:10px;height:56px}
+  .ig header .ig-mini{display:none}
+  .ig-word{font-size:23px}
+  .ig-word svg{display:none}
+  .ig header label{flex:1;gap:4px;padding:5px 9px}
+  .ig input{font-size:13px}
+  .site.ig[data-mode] .view-switch{font-size:11px}
+  .ig-profile{grid-template-columns:28% 1fr;gap:10px 8px}
+  .ig-avatar{width:min(24vw,110px);height:min(24vw,110px);grid-row:span 2;padding:3px}
+  .ig-avatar span{font-size:28px;border-width:3px}
+  .ig-name{flex-wrap:wrap;gap:6px}
+  .ig h1{font-size:18px;width:100%}
+  .ig-name a{padding:6px 10px;font-size:13px}
+  .ig-counts{font-size:13px;gap:12px}
+  .ig-bio{grid-column:1/-1}
+  .ig-highlights{gap:12px;padding:16px 0}
+  .ig-highlights button{font-size:11px;min-width:61px}
+  .ig-highlights .ig-ring{width:60px;height:60px;padding:2px}
+  .ig-tabs{gap:22px}
+  .ig-grid{gap:3px}
+  .ig-grid small{display:none}
+  .ig-grid span{font-size:clamp(11px,3vw,17px);overflow-wrap:anywhere}
+  .ig-frame{grid-template-columns:100%;grid-template-rows:30% 70%;height:88dvh}
+  .ig-author,.ig-actions{padding:9px 16px}
+  .ig-copy{padding:14px}
+}
