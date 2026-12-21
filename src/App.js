@@ -3,6 +3,7 @@ import { MotionConfig } from "motion/react";
 import "@fontsource-variable/manrope";
 import "@fontsource/ibm-plex-mono/400.css";
 import "./App.css";
+import YouTube from "./components/YouTube";
 import Amazon from "./components/Amazon";
 import Netflix from "./components/Netflix";
 import "./Netflix.css";
@@ -18,6 +19,9 @@ import Nav from "./components/NavBarComponent";
 export default function App() {
   const [dark,setDark] = useState(()=>localStorage.getItem("theme")==="dark");
   const [mode, setMode] = useState("Classic");
+  if (mode === "YouTube") return <MotionConfig reducedMotion="user">
+    <YouTube setMode={setMode}/>
+  </MotionConfig>;
   if (mode === "Amazon") return <MotionConfig reducedMotion="user">
     <Amazon setMode={setMode}/>
   </MotionConfig>;

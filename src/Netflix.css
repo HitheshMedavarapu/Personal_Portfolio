@@ -1,6 +1,5 @@
 [data-mode="Netflix"]{--accent:#e50914;--paper:#141414;--ink:white;--muted:#ccc;--line:#393939}
 [data-mode="Amazon"]{--accent:#ff9900}
-[data-mode="YouTube"]{--accent:#ff0033}
 [data-mode="Reddit"]{--accent:#ff4500}
 [data-mode="Instagram"]{--accent:#c13584}
 [data-mode="Instagram"] .mode-thumb{background:linear-gradient(115deg,#f58529,#c13584,#5851db)}

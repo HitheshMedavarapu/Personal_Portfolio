@@ -1,0 +1,97 @@
+.site.yt{--accent:#FF0033;--paper:#0f0f0f;--ink:#fff;--muted:#aaa;--line:#393939;font:14px/1.45 Arial,sans-serif}
+.site.yt[data-mode] .view-switch{background:#242424;border-color:#393939;color:#eee;margin:8px auto 18px;font-family:"Manrope Variable",sans-serif}
+.yt .mode-thumb{background:var(--accent)}
+.yt button:not(.view-switch button){border:none}
+.yt header,.yt-logo,.yt form,.yt-contact,.yt-actions,.yt-actions a,.yt-channel,.yt-tabs,.yt-meta,.yt aside button{display:flex;align-items:center}
+.yt header{height:62px;padding:0 24px;gap:20px;border:none}
+.yt header button,.yt-avatar,.yt-logo span{display:grid;place-items:center}
+.yt header .yt-logo{display:flex;font:bold 23px/1 Arial;letter-spacing:-1.6px;gap:4px}
+.yt-logo span{border-radius:8px;background:var(--accent);width:34px;height:24px}
+.yt header svg,.yt aside svg{width:22px;height:22px}
+.yt .yt-logo svg{width:16px;height:16px}
+.yt form{margin:auto;width:min(50%,630px);border:1px solid #373737;border-radius:24px;height:40px;overflow:hidden}
+.yt form:focus-within{border-color:#3ea6ff}
+.yt input{flex:1;min-width:0;background:none;color:white;font-size:16px;padding-left:16px;border:none;outline:none}
+.yt form button{padding:0 12px;height:100%}
+.yt form button:last-child{background:#272727;width:64px;border-left:1px solid #373737}
+.yt-contact,.yt-actions a,.yt-back{background:#292929;padding:9px 16px;border-radius:30px;gap:8px;font-weight:600}
+.yt-avatar{flex:none;background:linear-gradient(135deg,#ff3455,#95001c);color:white;width:34px;height:34px;border-radius:50%;font-size:13px;font-weight:bold;letter-spacing:-.05em}
+.yt-layout{display:grid;grid-template-columns:90px minmax(0,1fr);min-height:70vh}
+.yt-layout.expanded{grid-template-columns:190px minmax(0,1fr)}
+.yt aside{padding:0 6px}
+.yt aside button{flex-direction:column;justify-content:center;width:100%;height:72px;font-size:11px;gap:6px;border-radius:10px}
+.yt aside button:hover,.yt aside button[aria-pressed=true],.yt-actions a:hover,.yt-contact:hover,.yt-back:hover{background:#393939;color:white}
+.yt .expanded aside button{flex-direction:row;justify-content:start;gap:16px;padding-left:14px;font-size:15px;height:48px}
+.yt-overlay{display:none}
+.yt main{width:94%;max-width:1320px;margin:0 auto;overflow-wrap:anywhere}
+.yt-banner{border-radius:16px;background-size:cover;background-position:50% 63%;height:clamp(160px,15vw,230px);padding-left:6%;display:flex;flex-direction:column;justify-content:center;font-size:16px}
+.yt-banner span,.yt-thumb b{font:400 clamp(44px,5.5vw,86px)/1 "Bebas Neue",Arial,sans-serif}
+.yt-channel{padding:22px 0;gap:24px;color:var(--muted)}
+.yt-channel .yt-avatar{width:144px;height:144px;font-size:56px}
+.yt h1{font:bold clamp(26px,3vw,40px)/1.1 Arial;letter-spacing:-.045em;color:white;margin:0 0 6px}
+.yt-channel strong{color:#eee}
+.yt-channel p{margin:7px 0 14px;max-width:660px}
+.yt-actions{gap:10px;color:white}
+.yt-actions a:first-child{background:white;color:black}
+.yt-tabs{gap:26px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.yt .yt-tabs button{flex:none;white-space:nowrap;font-size:16px;font-weight:bold;color:var(--muted);padding:10px 0;border-bottom:3px solid transparent}
+.yt .yt-tabs button[aria-pressed=true],.yt .yt-tabs button:hover{color:white;border-color:white}
+.yt h2{font:bold 23px/1.3 Arial;letter-spacing:-.03em;margin:24px 0 16px}
+.yt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px}
+.yt-row{border-bottom:1px solid var(--line);padding-bottom:28px}
+.yt-card{text-align:left;align-self:start;display:block;width:100%}
+.yt-thumb{position:relative;display:flex;aspect-ratio:16/9;overflow:hidden;isolation:isolate;align-items:flex-end;padding:6%;border-radius:13px;container-type:inline-size}
+.yt-thumb img,.yt-thumb::after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.yt-thumb::after{content:"";background:linear-gradient(15deg,#02040be8,transparent 85%);z-index:-1}
+.yt-thumb b{font-size:clamp(19px,10cqw,60px);text-shadow:0 1px 6px #0009;max-width:90%}
+.yt-thumb svg{position:absolute;top:12px;right:12px;background:#000b;border-radius:6px;padding:6px;width:32px;height:28px}
+.yt-card:hover .yt-thumb svg{background:var(--accent)}
+.yt-card:hover .yt-thumb{outline:2px solid white}
+.yt-meta{gap:12px;margin-top:12px;align-items:flex-start;color:var(--muted)}
+.yt-meta strong,.yt-meta span span{display:block}
+.yt-meta strong{font-size:16px;line-height:1.3;color:white;margin-bottom:4px}
+.yt section{padding:0 0 30px;border-top:0}
+.yt .wrap{width:100%}
+.yt small{display:none}
+.yt footer{background:#181818;padding:24px 6% 44px}
+.yt footer h2{font-size:38px}
+.yt-watch{display:grid;grid-template-columns:minmax(0,1fr) 26%;gap:28px;margin:18px 0}
+.yt-watch h2{margin-top:0}
+.yt-watch h1{margin:14px 0;font-size:24px}
+.yt-watch .yt-card{margin-bottom:20px}
+.yt-description{border-radius:14px;background:#242424;margin-top:16px;padding:20px;font-size:16px}
+.yt-description p,.yt-description li{margin-bottom:12px;color:#eee}
+.yt-description ul,.yt-description .tags{margin:0}
+.yt-description .metrics+.tags{margin-top:20px}
+.yt-description a{color:#57adff}
+@media(max-width:960px){
+  .yt-layout,.yt-layout.expanded{display:block}
+  .yt aside,.yt-contact{display:none}
+  .yt .expanded aside{display:block;position:fixed;inset:62px auto 0 0;z-index:4;background:#101010;width:210px;overflow:auto}
+  .yt .yt-overlay{display:block;position:fixed;inset:0;background:#0009;z-index:3;width:100%}
+  .yt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .yt-watch{display:block}
+  .yt-watch h2{margin-top:22px}
+}
+@media(max-width:600px){
+  .yt header{padding:0 12px;gap:10px;height:56px}
+  .yt header .yt-logo{font-size:18px;letter-spacing:-1px}
+  .yt-logo span{width:26px;height:19px;border-radius:5px}
+  .yt header .yt-avatar{display:none}
+  .yt form{flex:1;min-width:0;height:34px}
+  .yt form button,.yt form button:last-child{width:32px;padding:0}
+  .yt form svg{width:16px}
+  .yt input{font-size:13px;padding-left:9px}
+  .yt .expanded aside{top:56px}
+  .yt-banner{height:110px;font-size:13px}
+  .yt-banner span{font-size:36px}
+  .yt-channel{align-items:start;gap:12px;padding:16px 0;font-size:13px}
+  .yt-channel .yt-avatar{width:54px;height:54px;font-size:22px}
+  .yt-channel>div{flex:1}
+  .yt-channel h1{font-size:22px}
+  .yt-channel p,.yt-actions{margin-left:-66px}
+  .yt-channel p{margin-top:18px}
+  .yt-actions a{padding:9px 12px}
+  .yt-tabs{gap:18px}
+  .yt-grid{grid-template-columns:1fr}
+}
