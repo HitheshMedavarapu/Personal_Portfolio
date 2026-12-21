@@ -137,3 +137,8 @@ footer a{gap:6px;width:fit-content;font-size:clamp(16px,3vw,38px)}
   .mobile-contact{display:block}
   .bar{gap:6px}
 }
+
+.about-portrait{width:clamp(64px,7vw,96px);aspect-ratio:1;border-radius:50%;order:1;margin-left:auto}
+@media(max-width:480px){
+  #about h2:has(.about-portrait){font-size:30px;gap:8px}
+}

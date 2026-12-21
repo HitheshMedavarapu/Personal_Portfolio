@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight, Download, Info, Play, X } from "lucide-react
 import "@fontsource/bebas-neue/latin-400.css";
 import resume from "../assets/resume.pdf";
 import { Intro } from "./LandingPageComponent";
-import { Biography } from "./AboutmeComponent";
+import About from "./AboutmeComponent";
 import Publications from "./PublicationsComponent";
 
 import { still, jobs, projects, topics } from "./portfolioCatalog";
@@ -88,7 +88,7 @@ export default function Netflix() {
     <Shelf id="projects" title="Projects" items={projects} select={select}/>
     <Shelf id="skills" title="Skills" items={topics} select={select}/>
     <Publications/>
-    <section id="about"><div className="wrap"><h2>About me</h2><article><Biography/></article></div></section>
+    <About/>
     {selected && <Details item={selected} dismiss={()=>select(null)}/>}
   </>;
 }

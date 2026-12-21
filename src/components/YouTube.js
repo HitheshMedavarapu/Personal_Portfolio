@@ -1,3 +1,4 @@
+import portrait from "../assets/hithesh.jpeg";
 import { useEffect, useRef, useState } from "react";
 import { Bookmark, BriefcaseBusiness, CodeXml, Download, House, Library, Mail, Menu, Play, Search, UserRound, X } from "lucide-react";
 import { jobs, projects, topics, still } from "./portfolioCatalog";
@@ -99,7 +100,7 @@ export default function YouTube({setMode}) {
               California, USA
             </div>
             <div className="yt-channel">
-              <span className="yt-avatar">HM</span>
+              <img className="yt-avatar" src={portrait} alt="Hithesh Medavarapu"/>
               <div>
                 <h1>Hithesh Medavarapu</h1>
                 <strong>@HitheshMedavarapu</strong> · 4 years of experience
@@ -120,7 +121,7 @@ export default function YouTube({setMode}) {
             <div className="yt-grid">{items.map(item=><Thumbnail key={item.title} item={item} open={open}/>)}</div>
           </div>)}
           {!term && (tab==="Home" || tab==="Publications") && <Publications/>}
-          {!term && (tab==="Home" || tab==="About") && <About/>}
+          {!term && (tab==="Home" || tab==="About") && <About showPortrait={false}/>}
         </>}
       </main>
     </div>

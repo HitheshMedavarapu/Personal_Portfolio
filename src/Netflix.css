@@ -70,7 +70,7 @@ body:has(.feature-modal[open]){overflow:hidden}
 .feature-copy strong,.feature-copy a{color:white}
 .feature-copy a{display:inline-flex;align-items:center;gap:6px;text-decoration:underline}
 .feature-copy .metrics b{color:#ff6971}
-[data-mode="Netflix"] #publications small{display:none}
+[data-mode="Netflix"] :is(#publications,#about) small{display:none}
 [data-mode="Netflix"] footer{background:#090909}
 @media(max-width:1050px){
   [data-mode="Netflix"] .brand{margin-right:auto}

@@ -1,3 +1,4 @@
+import portrait from "../assets/hithesh.jpeg";
 import { useState } from "react";
 import { ArrowBigDown, ArrowBigUp, Bookmark, Briefcase, CodeXml, Download, GraduationCap, House, Mail, Menu, MessageSquareText, Newspaper, Pin, Search, Wrench, X } from "lucide-react";
 import ViewSwitcher from "./ViewSwitcher";
@@ -99,7 +100,7 @@ export default function Reddit({setMode}) {
       <main>
         <div className="rd-banner" style={{backgroundImage:`url(${still("sunrise")})`}}/>
         <div className="rd-identity">
-          <span>HM</span>
+          <img src={portrait} alt="Hithesh Medavarapu"/>
           <div><h1>Hithesh Medavarapu</h1>u/HitheshMedavarapu</div>
           <a href={resume} className="rd-orange" download="Hithesh-Medavarapu-Resume.pdf"><Download/> Résumé</a>
         </div>

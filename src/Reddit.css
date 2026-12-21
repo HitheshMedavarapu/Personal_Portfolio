@@ -22,7 +22,7 @@
 .rd main{width:94%;max-width:1160px;margin:0 auto 42px;min-width:0}
 .rd-banner{height:clamp(132px,13vw,212px);border-radius:16px;background-size:cover;background-position:center 52%}
 .rd-identity{padding:10px 12px 20px;gap:16px;color:var(--muted)}
-.rd-identity>span{display:grid;place-items:center;width:104px;height:104px;margin-top:-42px;border:5px solid var(--paper);border-radius:50%;font:bold 36px Arial;letter-spacing:-2px;background:linear-gradient(145deg,#ff8038,#e53600);color:white}
+.rd-identity>img{width:104px;height:104px;margin-top:-42px;border:5px solid var(--paper);border-radius:50%}
 .rd h1{font:bold clamp(24px,2.3vw,36px)/1.15 Arial;letter-spacing:-.04em;margin:0;color:white}
 .rd-identity a{margin-left:auto}
 .rd-columns{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:26px}
@@ -82,7 +82,7 @@
   .rd header a svg{display:none}
   .rd input{font-size:13px}
   .rd-identity{position:relative;padding:6px 2px 12px;gap:8px;flex-wrap:wrap;font-size:12px}
-  .rd-identity>span{height:66px;width:66px;font-size:24px;margin-top:-30px}
+  .rd-identity>img{height:66px;width:66px;margin-top:-30px}
   .rd h1{font-size:19px}
   .rd-identity a{position:absolute;right:10px;bottom:calc(100% + 10px)}
   .rd-identity>div{flex:1;min-width:175px}

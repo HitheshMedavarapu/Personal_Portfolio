@@ -1,3 +1,4 @@
+import portrait from "../assets/hithesh.jpeg";
 import { useEffect, useRef, useState } from "react";
 import { Bookmark, Camera, ChevronLeft, ChevronRight, Download, Grid3X3, Heart, Link2, Search, Send, X } from "lucide-react";
 import ViewSwitcher from "./ViewSwitcher";
@@ -96,7 +97,7 @@ export default function Instagram({setMode}) {
     <main>
       <div className="ig-profile">
         <button className="ig-ring ig-avatar" onClick={()=>highlight("About")} aria-label="View profile">
-          <span style={{backgroundImage:`linear-gradient(#08092d44,#08092d66),url(${still("stars")})`}}>HM</span>
+          <img src={portrait} alt="Hithesh Medavarapu"/>
         </button>
         <div className="ig-name">
           <h1>{handle}</h1>
