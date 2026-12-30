@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { experienceData } from "./ExperienceComponent";
-import { AssistantDetails, sideProjects } from "./ProjectsComponent";
+import { AssistantDetails, DigThroughDetails, digThrough, sideProjects } from "./ProjectsComponent";
 import skills from "./skills.json";
 
 export const still = name => process.env.PUBLIC_URL + "/stills/" + name + ".jpg";
@@ -24,7 +24,8 @@ export const projects = [
         View on GitHub <ArrowUpRight/>
       </a>
     </>
-  }))
+  })),
+  { ...digThrough, caption: "Fun project", keywords: digThrough.description, details: <DigThroughDetails /> }
 ];
 
 const skillImages = ["laptop", "chip", "office", "servers", "stars", "city", "sunrise", "team"];
